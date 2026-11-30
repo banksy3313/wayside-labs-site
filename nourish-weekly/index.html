@@ -125,9 +125,9 @@ layout: null
     </ul>
     <div class="get-app">
       {% include nw-store-badges.html play="top" %}
-      <!-- Play link in the share text uses utm_source, utm_medium and utm_campaign. The listing still opens with those params. -->
+      <!-- Play link in the share text carries the UTMs in Google Play's referrer parameter (whatsapp / share / nw_site_share). -->
       <a class="wa-share"
-         href="https://wa.me/?text=Nourish%20Weekly%20plans%20your%20meals%20for%20the%20week%20and%20builds%20the%20shopping%20list.%20Try%20it%20free%20on%20Google%20Play%3A%20https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Duk.cagroup.nourish%26utm_source%3Dwhatsapp%26utm_medium%3Dshare%26utm_campaign%3Dnw_site_share"
+         href="https://wa.me/?text=Nourish%20Weekly%20plans%20your%20meals%20for%20the%20week%20and%20builds%20the%20shopping%20list.%20Try%20it%20free%20on%20Google%20Play%3A%20https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Duk.cagroup.nourish%26referrer%3Dutm_source%253Dwhatsapp%2526utm_medium%253Dshare%2526utm_campaign%253Dnw_site_share"
          target="_blank"
          rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
