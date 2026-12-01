@@ -10,8 +10,10 @@
   badge is first. Aspect ratios are not changed.
   Pass style=false when the <style> block is already on the page.
   Pass closing=true for a second row lower on the page.
-  Pass play=top, play=bottom or play=mealplan to tag the Google Play badge with a site referrer.
-  Omit play to keep the untagged Play listing URL.
+  Pass play=top, play=bottom or play=mealplan to tag both store badges for that spot.
+  Play keeps its referrer. The App Store link adds pt=129486200, mt=8 and
+  ct=site_nw_top, ct=site_nw_bottom or ct=site_nw_mealplan.
+  Omit play to keep both listing URLs untagged.
 {% endcomment %}
 {% unless include.style == false %}
 <style>
@@ -47,7 +49,7 @@
 </style>
 {% endunless %}
 <div class="store-badges{% if include.closing %} store-badges--closing{% endif %}">
-  <a class="store-badge" href="https://apps.apple.com/gb/app/nourish-weekly-meal-planner/id6814167386">
+  <a class="store-badge" href="{% if include.play == 'top' %}https://apps.apple.com/gb/app/nourish-weekly-meal-planner/id6814167386?pt=129486200&ct=site_nw_top&mt=8{% elsif include.play == 'bottom' %}https://apps.apple.com/gb/app/nourish-weekly-meal-planner/id6814167386?pt=129486200&ct=site_nw_bottom&mt=8{% elsif include.play == 'mealplan' %}https://apps.apple.com/gb/app/nourish-weekly-meal-planner/id6814167386?pt=129486200&ct=site_nw_mealplan&mt=8{% else %}https://apps.apple.com/gb/app/nourish-weekly-meal-planner/id6814167386{% endif %}">
     <img src="/assets/badges/download-on-the-app-store-en-gb.svg"
          width="119.66407" height="40"
          alt="Download on the App Store" />
