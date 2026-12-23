@@ -117,9 +117,12 @@ hide_follow_us: true
         <li>answers about what the puppy already knows;</li>
         <li>lesson progress;</li>
         <li>toilet-log entries;</li>
+        <li>the cue sheet;</li>
         <li>household invite codes;</li>
         <li>the account and the time of failed invite-code attempts. We do not store the code that was typed.</li>
       </ul>
+      <p>The cue sheet is a shared list. It records what the puppy should do, the word the household uses, and an optional hand signal. It is stored in our database. Everyone in the household can see and change it. Before the puppy is saved to an account, the list is only on the phone.</p>
+      <p>With each cue we store when it was last changed and the account ID of whoever last changed it. We don't store a name or email with a cue.</p>
       <p>Household members can see shared puppy data, including the toilet log, and each other’s email address in the member list.</p>
       <p>‘Inside/outside’ in the toilet log is a button, not GPS.</p>
       <p>We use the household and puppy data to provide the app you asked for. The lawful basis is contract.</p>
@@ -139,7 +142,7 @@ hide_follow_us: true
       </ul>
       <p>General date reminders and the first-walk date stay on that phone. They are not sent to our online database, and they are not shared with the household.</p>
       <p>Reminders are local notifications scheduled on the phone. They are optional. The app does not request a push token. A general date reminder’s title can show on the phone’s lock screen, so anyone who can see the phone may be able to read it.</p>
-      <p>Signing out, or successfully deleting the account in the app, clears the puppy, lessons, toilet log, reminder settings, general date reminders, first-walk date and other PupStart details stored on that phone. Deletion signs the person out. It does not clear another household member’s phone or another device.</p>
+      <p>Signing out, or successfully deleting the account in the app, clears the puppy, lessons, toilet log, cue sheet, reminder settings, general date reminders, first-walk date and other PupStart details stored on that phone. Leaving a household also clears the cue sheet from that phone. Deletion signs the person out. It does not clear another household member’s phone or another device.</p>
       <p>If the phone’s own backup is on, the backup may keep a copy until the person deletes it in the phone’s backup settings. Wayside Labs cannot read that backup.</p>
     </section>
 
@@ -158,7 +161,7 @@ hide_follow_us: true
         <li>Supabase, which provides our online database.</li>
         <li>An email delivery service, which sends the sign-in emails and acts for us.</li>
         <li>Hosting services, which can see technical request data such as IP addresses in server logs.</li>
-        <li>Other members of your household, who can see shared puppy data, including the toilet log, and each other’s email address in the member list.</li>
+        <li>Other members of your household, who can see shared puppy data, including the toilet log, and each other’s email address in the member list. They can also see and change the cue sheet.</li>
       </ul>
       <p>The app does not include ads, analytics, crash-reporting or tracking SDKs. It does not request location, camera, microphone, contacts or photos.</p>
     </section>
@@ -170,18 +173,19 @@ hide_follow_us: true
 
     <section>
       <h2>How long it is kept</h2>
-      <p>We keep account, household and puppy data until the account is deleted. If other household members remain, the shared puppy, lesson and toilet data stays for them, with the deleted person’s ID removed from it. Invite records also stay in that case, with the deleted person’s ID removed. The shared toilet log includes entries marked as deleted.</p>
+      <p>We keep account, household and puppy data until the account is deleted. If other household members remain, the shared puppy, lesson and toilet data stays for them, with the deleted person’s ID removed from it. The cue sheet also stays with the household, and that person’s account ID is removed from it. If they were the last person, the household and its cues are deleted. Invite records also stay in that case, with the deleted person’s ID removed. The shared toilet log includes entries marked as deleted.</p>
       <p>A deleted toilet-log entry disappears from the app, but a record marked as deleted stays in the database until the household is deleted.</p>
+      <p>If someone deletes a cue it disappears from the app, but its words stay on our server until the household is deleted.</p>
       <p>Invite codes stop working after 7 days. Their record stays until it is removed or the household is deleted.</p>
       <p>For a failed invite-code attempt, we record the account and the time, not the code typed. We keep that record until the account is deleted.</p>
       <p>Server logs are kept by the hosting provider for a limited period under its own settings.</p>
       <p>If you ask us by email to delete the account, we complete that request within 30 days.</p>
-      <p>Signing out, or successfully deleting the account in the app, clears the PupStart details stored on that phone, including general date reminders and the first-walk date. If deletion is done by email, the copy on the phone stays until you sign out in the app or uninstall it. If the phone’s own backup is on, the backup may keep a copy until you delete it in the phone’s backup settings. Wayside Labs cannot read that backup.</p>
+      <p>Signing out, or successfully deleting the account in the app, clears the PupStart details stored on that phone, including the cue sheet, general date reminders and the first-walk date. Leaving a household also clears the cue sheet from that phone. If deletion is done by email, the copy on the phone stays until you sign out in the app or uninstall it. If the phone’s own backup is on, the backup may keep a copy until you delete it in the phone’s backup settings. Wayside Labs cannot read that backup.</p>
     </section>
 
     <section>
       <h2>Deleting your data</h2>
-      <p>In the app, open Settings, then Delete account, and confirm. This removes your own rows and your sign-in account, including failed invite-code attempts. It signs you out and clears the PupStart data on that phone, including general date reminders and the first-walk date. If you are the only household member, the household and its data are deleted too. If other members remain, the shared puppy, lesson and toilet data stays for them, with your ID removed from it. Invite records and the shared toilet log, including entries marked as deleted, also stay, with your ID removed.</p>
+      <p>In the app, open Settings, then Delete account, and confirm. This removes your own rows and your sign-in account, including failed invite-code attempts. It signs you out and clears the PupStart data on that phone, including the cue sheet, general date reminders and the first-walk date. If you are the only household member, the household and its data are deleted too, including its cues. If other members remain, the shared puppy, lesson and toilet data stays for them, with your ID removed from it. The cue sheet also stays with the household, and your account ID is removed from it. Invite records and the shared toilet log, including entries marked as deleted, also stay, with your ID removed.</p>
       <p>If you no longer have the app, email <a href="mailto:support@waysidelabs.co.uk?subject=Delete%20my%20PupStart%20account">support@waysidelabs.co.uk</a> from the account’s email address. Use the subject “Delete my PupStart account”. We complete emailed deletion requests within 30 days. The copy on the phone stays until you sign out in the app or uninstall it.</p>
       <p>The steps above, and how to ask if you no longer have the app, are on the <a href="../delete-account/">delete your account and data</a> page.</p>
     </section>
