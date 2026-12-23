@@ -103,11 +103,12 @@ hide_follow_us: true
       <p>You sign in with your email address. We send a one-time 6-digit code to that address, and you enter the code in the app. There is no password.</p>
       <p>The sign-in session is stored on the phone so you stay signed in.</p>
       <p>Sign-in emails are sent through an email delivery service acting for us.</p>
+      <p>We use the account and the sign-in code to provide the app you asked for. The lawful basis is contract.</p>
     </section>
 
     <section>
       <h2>Data stored in our online database</h2>
-      <p>We store the following in our online database, provided by Supabase, over an encrypted (HTTPS) connection:</p>
+      <p>We store the following in our online database, provided by Supabase, over an encrypted (HTTPS) connection. The main database is in London, UK.</p>
       <ul>
         <li>email address;</li>
         <li>account ID;</li>
@@ -116,10 +117,13 @@ hide_follow_us: true
         <li>answers about what the puppy already knows;</li>
         <li>lesson progress;</li>
         <li>toilet-log entries;</li>
-        <li>household invite codes and failed invite-code attempts.</li>
+        <li>household invite codes;</li>
+        <li>the account and the time of failed invite-code attempts. We do not store the code that was typed.</li>
       </ul>
       <p>Household members can see shared puppy data, including the toilet log, and each other’s email address in the member list.</p>
       <p>‘Inside/outside’ in the toilet log is a button, not GPS.</p>
+      <p>We use the household and puppy data to provide the app you asked for. The lawful basis is contract.</p>
+      <p>We use failed invite-code attempts to keep the service secure and working. The lawful basis is legitimate interests.</p>
     </section>
 
     <section>
@@ -132,6 +136,8 @@ hide_follow_us: true
         <li>cached copies of data.</li>
       </ul>
       <p>Reminders are local notifications scheduled on the phone. They are optional. The app does not request a push token.</p>
+      <p>Signing out, or successfully deleting the account in the app, clears the puppy, lessons, toilet log, reminder settings and other PupStart details stored on that phone. Deletion signs the person out. It does not clear another household member’s phone or another device.</p>
+      <p>If the phone’s own backup is on, the backup may keep a copy until the person deletes it in the phone’s backup settings. Wayside Labs cannot read that backup.</p>
     </section>
 
     <section>
@@ -140,6 +146,7 @@ hide_follow_us: true
       <p>When you ask for a code, the app sends your email address so we can sign you in. The email delivery service sends the 6-digit code.</p>
       <h3>Hosting</h3>
       <p>The app talks to our online database over HTTPS. Hosting services can see technical request data such as IP addresses in server logs.</p>
+      <p>We use hosting server logs to keep the service secure and working. The lawful basis is legitimate interests.</p>
     </section>
 
     <section>
@@ -159,9 +166,20 @@ hide_follow_us: true
     </section>
 
     <section>
+      <h2>How long it is kept</h2>
+      <p>We keep account, household and puppy data until the account is deleted. If other household members remain, the shared puppy, lesson and toilet data stays for them, with the deleted person’s ID removed from it. Invite records also stay in that case, with the deleted person’s ID removed. The shared toilet log includes entries marked as deleted.</p>
+      <p>A deleted toilet-log entry disappears from the app, but a record marked as deleted stays in the database until the household is deleted.</p>
+      <p>Invite codes stop working after 7 days. Their record stays until it is removed or the household is deleted.</p>
+      <p>For a failed invite-code attempt, we record the account and the time, not the code typed. We keep that record until the account is deleted.</p>
+      <p>Server logs are kept by the hosting provider for a limited period under its own settings.</p>
+      <p>If you ask us by email to delete the account, we complete that request within 30 days.</p>
+      <p>Signing out, or successfully deleting the account in the app, clears the PupStart details stored on that phone. If deletion is done by email, the copy on the phone stays until you sign out in the app or uninstall it. If the phone’s own backup is on, the backup may keep a copy until you delete it in the phone’s backup settings. Wayside Labs cannot read that backup.</p>
+    </section>
+
+    <section>
       <h2>Deleting your data</h2>
-      <p>In the app, open Settings, then Delete account, and confirm. This removes your own rows and your sign-in account. If you are the only household member, the household and its data are deleted too. If other members remain, the shared puppy, lesson and toilet data stays for them, with your ID removed from it.</p>
-      <p>If you no longer have the app, email <a href="mailto:support@waysidelabs.co.uk?subject=Delete%20my%20PupStart%20account">support@waysidelabs.co.uk</a> from the account’s email address. Use the subject “Delete my PupStart account”.</p>
+      <p>In the app, open Settings, then Delete account, and confirm. This removes your own rows and your sign-in account, including failed invite-code attempts. It signs you out and clears the PupStart data on that phone. If you are the only household member, the household and its data are deleted too. If other members remain, the shared puppy, lesson and toilet data stays for them, with your ID removed from it. Invite records and the shared toilet log, including entries marked as deleted, also stay, with your ID removed.</p>
+      <p>If you no longer have the app, email <a href="mailto:support@waysidelabs.co.uk?subject=Delete%20my%20PupStart%20account">support@waysidelabs.co.uk</a> from the account’s email address. Use the subject “Delete my PupStart account”. We complete emailed deletion requests within 30 days. The copy on the phone stays until you sign out in the app or uninstall it.</p>
       <p>The steps above, and how to ask if you no longer have the app, are on the <a href="../delete-account/">delete your account and data</a> page.</p>
     </section>
 
@@ -169,11 +187,17 @@ hide_follow_us: true
       <h2>Your rights</h2>
       <p>If UK data protection law applies, you can ask us for a copy of the personal data we hold about you, and you can ask us to correct it, delete it, restrict it, or send you a portable copy. You can object to processing based on legitimate interests. You can also complain to the Information Commissioner’s Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
       <p>The practical way to delete the account is in the app, as described above. Email <a href="mailto:support@waysidelabs.co.uk">support@waysidelabs.co.uk</a> if you want help.</p>
+      <p>We use the account, the sign-in code, household data and puppy data to provide the app you asked for. The lawful basis is contract. We use failed invite-code attempts and hosting server logs to keep the service secure and working. The lawful basis is legitimate interests.</p>
     </section>
 
     <section>
       <h2>Website analytics</h2>
       <p>These website pages use Cloudflare Web Analytics, which is cookieless and does not collect personal data, so we can see which pages are visited.</p>
+    </section>
+
+    <section>
+      <h2>Transfers outside the UK</h2>
+      <p>The main database is in London, UK. Supabase, our email delivery service, Apple and Google may process data outside the United Kingdom, including in the United States. Where the law requires a safeguard for that transfer, the safeguard is the provider’s contractual terms or another lawful transfer mechanism.</p>
     </section>
 
     <section>
